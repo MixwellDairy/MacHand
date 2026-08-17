@@ -1,0 +1,3 @@
+# Placeholder file for MediaPipe gesture recognizer task model.
+# Run scripts/download_model.sh to download the official model file from Google MediaPipe models repository:
+# https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
